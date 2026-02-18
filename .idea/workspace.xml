@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c0aa561f-346b-413f-b542-b309b5b3e973" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/.idea/artifacts/EmmployeeDepartmentManagement_jar.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/.idea/libraries/mysql_connector_j_9_5_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/EmmployeeDepartmentManagement.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/EmmployeeDepartmentManagement.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/out/production/EmmployeeDepartmentManagement/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EmmployeeDepartmentManagement/out/production/EmmployeeDepartmentManagement/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../panchyat" beforeDir="false" afterPath="$PROJECT_DIR$/../panchyat" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Raunit0428&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Raunit0428/EmmployeeDepartmentManagement.git&quot;,
+    &quot;accountId&quot;: &quot;3e0ad57f-6f0d-41e9-b6c3-acf1077b29b7&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3911N0p4Iid43KgDEKLyYeDjccR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/rauni/OneDrive/Desktop/mini project/Student record System",
+    "onboarding.tips.debug.path": "C:/Users/rauni/OneDrive/Desktop/mini project/Student record System/src/Main.java",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "configurable.group.language",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c0aa561f-346b-413f-b542-b309b5b3e973" name="Changes" comment="" />
+      <created>1769848720998</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769848720998</updated>
+      <workItem from="1769848723175" duration="14000" />
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/dao/StudentDAO.java</url>
+          <line>12</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
